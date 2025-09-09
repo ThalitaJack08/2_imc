@@ -120,7 +120,7 @@ def main(page: ft.Page):
     result_text = ft.Text("", size=18, weight=ft.FontWeight.W_500, text_align=ft.TextAlign.CENTER)
 
     # Caminho da imagem (precisa estar no assets e no pyproject.toml)
-    image_path = "Senai.png"
+    image_path = "2_imc/Senai.png"
     image_control = (
         ft.Image(src=image_path, height=50, fit=ft.ImageFit.CONTAIN)
         if os.path.exists(image_path)
